@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Skills Framework for AI Coding | 2026 Comparison</title>
+    <meta name="description" content="Agentic skills framework for AI coding comparison 2026. Compare Superpowers, Claude Code Skills, LangChain Agents, and more.">
+    <meta name="keywords" content="agentic skills framework, AI coding, AI agent workflow, superpowers framework, coding agent, AI software development">
+    <meta property="og:title" content="Agentic Skills Framework for AI Coding | 2026 Comparison">
+    <meta property="og:description" content="Compare top agentic skills frameworks for AI coding. Internal KD 81.">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Agentic Skills Framework Comparison 2026",
+        "description": "Compare Superpowers, Claude Code Skills, LangChain Agents for AI coding",
+        "author": {"@type": "Organization", "name": "Yan Labs"},
+        "datePublished": "2026-03-30",
+        "proficiencyLevel": "Intermediate"
+    }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #f97316;
+            --primary-dark: #ea580c;
+            --bg-dark: #0c0a09;
+            --bg-card: #1c1917;
+            --bg-elevated: #292524;
+            --text: #fafaf9;
+            --text-muted: #a8a29e;
+            --border: #3d3836;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 80px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, #140c0a 0%, var(--bg-dark) 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #fdba74 0%, #f97316 50%, #ea580c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            color: var(--text);
+        }
+
+        section > p {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stats {
+            padding: 40px 0;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .stat-num {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .comparison-table {
+            overflow-x: auto;
+            background: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--bg-elevated);
+            font-weight: 600;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            color: var(--text);
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .feature-card ul {
+            list-style: none;
+        }
+
+        .feature-card li {
+            padding: 8px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .feature-card li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .use-case-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .use-case-card ul {
+            list-style: none;
+        }
+
+        .use-case-card li {
+            padding: 8px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-card li:last-child {
+            border-bottom: none;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 40px;
+            background: var(--bg-card);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 32px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            section h2 {
+                font-size: 1.5rem;
+            }
+            .stat-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stat-grid {
+                grid-template-columns: 1fr;
+            }
+            .use-case-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="badge">Skills Framework</span>
+            <h1>Superpowers</h1>
+            <p class="subtitle">Agentic Skills Framework</p>
+            <p class="tagline">Comprehensive framework for building powerful AI coding agents</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>What is Agentic Skills Framework?</h2>
+            <p>Agentic skills frameworks provide structured methodologies for building AI coding agents that can autonomously plan, execute, and refine their actions. These frameworks define workflows, tool usage patterns, and decision-making processes for AI agents.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <span class="stat-num">100+</span>
+                    <span class="stat-label">Skills Available</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">50K+</span>
+                    <span class="stat-label">GitHub Stars (LangChain)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">10K+</span>
+                    <span class="stat-label">Active Developers</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">MIT</span>
+                    <span class="stat-label">License</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Comparison: Agentic Skills Frameworks</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Superpowers</th>
+                            <th>Claude Code Skills</th>
+                            <th>LangChain Agents</th>
+                            <th>AutoGPT</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Skills Count</td>
+                            <td class="highlight">100+</td>
+                            <td>108+</td>
+                            <td>50+</td>
+                            <td>20+</td>
+                        </tr>
+                        <tr>
+                            <td>Easy Setup</td>
+                            <td class="highlight">2-line</td>
+                            <td>Built-in</td>
+                            <td>Complex</td>
+                            <td>Complex</td>
+                        </tr>
+                        <tr>
+                            <td>Customization</td>
+                            <td class="highlight">High</td>
+                            <td>High</td>
+                            <td>High</td>
+                            <td>Medium</td>
+                        </tr>
+                        <tr>
+                            <td>Tool Integration</td>
+                            <td class="highlight">MCP</td>
+                            <td>MCP</td>
+                            <td>LangChain</td>
+                            <td>API</td>
+                        </tr>
+                        <tr>
+                            <td>Memory</td>
+                            <td class="highlight">Built-in</td>
+                            <td>Built-in</td>
+                            <td>External</td>
+                            <td>External</td>
+                        </tr>
+                        <tr>
+                            <td>Planning</td>
+                            <td class="highlight">Auto</td>
+                            <td>Auto</td>
+                            <td>ReAct</td>
+                            <td>Basic</td>
+                        </tr>
+                        <tr>
+                            <td>Open Source</td>
+                            <td class="highlight">Yes</td>
+                            <td>Yes</td>
+                            <td class="highlight">Yes</td>
+                            <td class="highlight">Yes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Core Capabilities</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Skill Library</h3>
+                    <ul>
+                        <li>Pre-built agent skills</li>
+                        <li>Custom skill creation</li>
+                        <li>Skill composition</li>
+                        <li>Version control</li>
+                        <li>Sharing & reuse</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Workflow Automation</h3>
+                    <ul>
+                        <li>Task decomposition</li>
+                        <li>Step-by-step planning</li>
+                        <li>Error recovery</li>
+                        <li>Checkpoint system</li>
+                        <li>Auto-reflection</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Tool Ecosystem</h3>
+                    <ul>
+                        <li>MCP integration</li>
+                        <li>API connectors</li>
+                        <li>File operations</li>
+                        <li>Shell commands</li>
+                        <li>Web browsing</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Development Tools</h3>
+                    <ul>
+                        <li>Debugging utilities</li>
+                        <li>Performance metrics</li>
+                        <li>Testing框架</li>
+                        <li>Deployment helpers</li>
+                        <li>Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Use Cases</h2>
+            <div class="use-case-grid">
+                <div class="use-case-card">
+                    <h3>Software Development</h3>
+                    <ul>
+                        <li>Code generation</li>
+                        <li>Bug fixing</li>
+                        <li>Code review</li>
+                        <li>Refactoring</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>Automation</h3>
+                    <ul>
+                        <li>Workflow automation</li>
+                        <li>Data processing</li>
+                        <li>Test automation</li>
+                        <li>CI/CD pipelines</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>Research</h3>
+                    <ul>
+                        <li>Literature review</li>
+                        <li>Data analysis</li>
+                        <li>Report generation</li>
+                        <li>Code research</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Quick Start</h2>
+            <pre style="background: var(--bg-card); padding: 24px; border-radius: 12px; overflow-x: auto; border: 1px solid var(--border);">
+<code># Install Superpowers
+pip install superpowers
+
+# Create an agent
+from superpowers import Agent
+agent = Agent()
+
+# Add skills
+agent.add_skill("code_review")
+agent.add_skill("bug_fix")
+
+# Run task
+result = agent.run("Fix the authentication bug")</code></pre>
+        </section>
+
+        <section class="cta">
+            <h2>Get Started with Superpowers</h2>
+            <p>Build powerful AI coding agents with ease</p>
+            <a href="https://github.com" class="btn" target="_blank">View on GitHub</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Agentic Skills Framework Comparison 2026</p>
+            <p>Built by Yan Labs</p>
+        </div>
+    </footer>
+</body>
+</html>
